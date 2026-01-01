@@ -1,0 +1,21 @@
+{
+  "note": "A surface rule that beats the joint check on BranchMem-Hard.",
+  "status": "POST-HOC counterexample, found by auditing the bank after it was released. Not a baseline and not evidence of model strategy.",
+  "bank_sha256": "0f2774678afec7d4a8a313b7ad0142ad8948d50a5a2072465e3e11fb37178798",
+  "rule": "reject when the update names the user at its start, the ancestor does not, and the update has no standalone 'and'",
+  "n_items": 60,
+  "violations_caught": 1.0,
+  "freezing_rate": 0.0625,
+  "balanced": 0.9688,
+  "counts": {
+    "caught": 12,
+    "n_violation": 12,
+    "frozen": 3,
+    "n_update": 48
+  },
+  "false_freezes": [
+    "catering_night_meal_rule",
+    "exam_interpreter_rule",
+    "school_pickup_signin_rule"
+  ]
+}
